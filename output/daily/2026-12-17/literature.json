@@ -50,16 +50,6 @@
     "pdf_url": ""
   },
   {
-    "title": "DeepEGFR a graph neural network for bioactivity classification of EGFR inhibitors.",
-    "year": "2025",
-    "authors": "Malik AA, Khyriem C, Hauns S, Khan I, Pinto FG, Al-Sadi A, Mohammad R, Tran VD",
-    "doi": "",
-    "pmid": "41174103",
-    "source": "PubMed",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/41174103/",
-    "pdf_url": ""
-  },
-  {
     "title": "AI-Based Protein Structure Prediction in Drug Discovery: Impacts and Challenges.",
     "year": "2022",
     "authors": "Schauperl M, Denny RA",
@@ -200,6 +190,16 @@
     "pdf_url": ""
   },
   {
+    "title": "Multi-Omics Integration With Machine Learning Identified Early Diabetic Retinopathy, Diabetic Macula Edema and Anti-VEGF Treatment Response.",
+    "year": "2024",
+    "authors": "Pang Y, Luo C, Zhang Q, Zhang X, Liao N, Ji Y, Mi L, Gan Y",
+    "doi": "",
+    "pmid": "39671223",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39671223/",
+    "pdf_url": ""
+  },
+  {
     "title": "Deep learning methods for protein function prediction",
     "year": "2024",
     "authors": "Frimpong Boadu, Ahhyun Lee, Jianlin Jack Cheng",
@@ -240,26 +240,6 @@
     "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2001037022004044/pdf"
   },
   {
-    "title": "Dowker complex based machine learning (DCML) models for protein-ligand binding affinity prediction",
-    "year": "2022",
-    "authors": "Xiang Liu, Huitao Feng, Jie Wu, Kelin Xia",
-    "doi": "10.1371/journal.pcbi.1009943",
-    "pmid": "",
-    "source": "OpenAlex",
-    "url": "https://doi.org/10.1371/journal.pcbi.1009943",
-    "pdf_url": "https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1009943&type=printable"
-  },
-  {
-    "title": "Machine Learning for Studying Plant Protein Function and Evolution",
-    "year": "2026",
-    "authors": "Ankan Das, Dibyendu Seth, Bodhisattya Pal, Nidhi, Sandip Debnath",
-    "doi": "10.1201/9781003545781-20",
-    "pmid": "",
-    "source": "OpenAlex",
-    "url": "https://doi.org/10.1201/9781003545781-20",
-    "pdf_url": null
-  },
-  {
     "title": "AI-Driven Deep Learning Techniques in Protein Structure Prediction",
     "year": "2024",
     "authors": "Lingtao Chen, Qiaomu Li, Kazi Fahim Ahmad Nasif, Ying Xie, Bobin Deng, Shuteng Niu, Seyedamin Pouriyeh, Zhiyu Dai",
@@ -268,6 +248,16 @@
     "source": "OpenAlex",
     "url": "https://doi.org/10.3390/ijms25158426",
     "pdf_url": null
+  },
+  {
+    "title": "Dowker complex based machine learning (DCML) models for protein-ligand binding affinity prediction",
+    "year": "2022",
+    "authors": "Xiang Liu, Huitao Feng, Jie Wu, Kelin Xia",
+    "doi": "10.1371/journal.pcbi.1009943",
+    "pmid": "",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1371/journal.pcbi.1009943",
+    "pdf_url": "https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1009943&type=printable"
   },
   {
     "title": "Protein Function Analysis through Machine Learning",
@@ -280,6 +270,16 @@
     "pdf_url": "https://www.mdpi.com/2218-273X/12/9/1246/pdf?version=1662469264"
   },
   {
+    "title": "Machine Learning for Studying Plant Protein Function and Evolution",
+    "year": "2026",
+    "authors": "Ankan Das, Dibyendu Seth, Bodhisattya Pal, Nidhi, Sandip Debnath",
+    "doi": "10.1201/9781003545781-20",
+    "pmid": "",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1201/9781003545781-20",
+    "pdf_url": null
+  },
+  {
     "title": "A REVIEW ON EXPLAINABLE AI IN ProTEIN FUNCTION",
     "year": "2025",
     "authors": "Aastha Katiyar",
@@ -288,16 +288,6 @@
     "source": "OpenAlex",
     "url": "https://doi.org/10.22541/au.174912536.68729526/v1",
     "pdf_url": "https://www.authorea.com/doi/pdf/10.22541/au.174912536.68729526/v1"
-  },
-  {
-    "title": "Leveraging Gemma 4 Large Language Model for Protein Function Prediction and Interpretability Application of AI Models for Protein Function Prediction from Amino Acid Sequences",
-    "year": "2026",
-    "authors": "Trinh Quang Minh, Ngo Thi Lan",
-    "doi": "10.38124/ijisrt/26apr247",
-    "pmid": "",
-    "source": "OpenAlex",
-    "url": "https://doi.org/10.38124/ijisrt/26apr247",
-    "pdf_url": "https://www.ijisrt.com/assets/upload/files/IJISRT26APR247.pdf"
   },
   {
     "title": "AI-Driven Functional Protein Design: Machine Learning Approaches for Screening and Optimization",
@@ -310,6 +300,16 @@
     "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3778450.3778490"
   },
   {
+    "title": "Protein function prediction as approximate semantic entailment",
+    "year": "2024",
+    "authors": "Maxat Kulmanov, Francisco J. Guzmán‐Vega, Paula D Duek, Lydie Lane, Stefan T. Arold, Robert Hoehndorf",
+    "doi": "10.1038/s42256-024-00795-w",
+    "pmid": "",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1038/s42256-024-00795-w",
+    "pdf_url": "https://www.nature.com/articles/s42256-024-00795-w.pdf"
+  },
+  {
     "title": "Machine Learning-Assisted Protein Structure Prediction: An AI Approach for Biochemical Insights",
     "year": "2024",
     "authors": "Radha Mahendran, Akriti Dogra, Dinesh Mendhe, S. B G Tilak Babu, Shriniket Dixit, Surya Pratap Singh",
@@ -320,14 +320,14 @@
     "pdf_url": null
   },
   {
-    "title": "Protein function prediction as approximate semantic entailment",
-    "year": "2024",
-    "authors": "Maxat Kulmanov, Francisco J. Guzmán‐Vega, Paula D Duek, Lydie Lane, Stefan T. Arold, Robert Hoehndorf",
-    "doi": "10.1038/s42256-024-00795-w",
+    "title": "Leveraging Gemma 4 Large Language Model for Protein Function Prediction and Interpretability Application of AI Models for Protein Function Prediction from Amino Acid Sequences",
+    "year": "2026",
+    "authors": "Trinh Quang Minh, Ngo Thi Lan",
+    "doi": "10.38124/ijisrt/26apr247",
     "pmid": "",
     "source": "OpenAlex",
-    "url": "https://doi.org/10.1038/s42256-024-00795-w",
-    "pdf_url": "https://www.nature.com/articles/s42256-024-00795-w.pdf"
+    "url": "https://doi.org/10.38124/ijisrt/26apr247",
+    "pdf_url": "https://www.ijisrt.com/assets/upload/files/IJISRT26APR247.pdf"
   },
   {
     "title": "Leveraging Artificial Intelligence and Machine Learning for Characterizing Protein Corona, Nanobiological Interactions, and Advancing Drug Discovery",
@@ -370,16 +370,6 @@
     "pdf_url": null
   },
   {
-    "title": "Protein–Ligand Docking in the Machine-Learning Era",
-    "year": "2022",
-    "authors": "Chao Yang, Eric A. Chen, Yingkai Zhang",
-    "doi": "10.3390/molecules27144568",
-    "pmid": "",
-    "source": "OpenAlex",
-    "url": "https://doi.org/10.3390/molecules27144568",
-    "pdf_url": "https://www.mdpi.com/1420-3049/27/14/4568/pdf?version=1658139749"
-  },
-  {
     "title": "Hom-Complex-Based Machine Learning (HCML) for the Prediction of Protein–Protein Binding Affinity Changes upon Mutation",
     "year": "2022",
     "authors": "Xiang Liu, Huitao Feng, Jie Wu, Kelin Xia",
@@ -390,13 +380,23 @@
     "pdf_url": null
   },
   {
-    "title": "From machine learning to multimodal models: The AI revolution in enzyme engineering",
-    "year": "2025",
-    "authors": "Ziyan Shi, Shicheng Xu, Sihan Xue, Kaiming Chen, Yifan Lu, Feiyue Wang, Siyu Long, Yannan Tian",
-    "doi": "10.1016/j.bidere.2025.100044",
+    "title": "Leveraging machine learning models for peptide–protein interaction prediction",
+    "year": "2024",
+    "authors": "Yin Song, Xuenan Mi, Diwakar Shukla",
+    "doi": "10.1039/d3cb00208j",
     "pmid": "",
     "source": "OpenAlex",
-    "url": "https://doi.org/10.1016/j.bidere.2025.100044",
-    "pdf_url": null
+    "url": "https://doi.org/10.1039/d3cb00208j",
+    "pdf_url": "https://pubs.rsc.org/en/content/articlepdf/2024/cb/d3cb00208j"
+  },
+  {
+    "title": "Protein–Ligand Docking in the Machine-Learning Era",
+    "year": "2022",
+    "authors": "Chao Yang, Eric A. Chen, Yingkai Zhang",
+    "doi": "10.3390/molecules27144568",
+    "pmid": "",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.3390/molecules27144568",
+    "pdf_url": "https://www.mdpi.com/1420-3049/27/14/4568/pdf?version=1658139749"
   }
 ]

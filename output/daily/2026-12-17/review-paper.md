@@ -48,13 +48,6 @@ This document compiles 40 recent papers related to the topic. AI drafting was un
 - Link: https://pubmed.ncbi.nlm.nih.gov/41255250/
 - Key finding / methods / datasets / limitations: **Extract from original paper after reading.**
 
-**DeepEGFR a graph neural network for bioactivity classification of EGFR inhibitors.**
-- Authors: Malik AA, Khyriem C, Hauns S, Khan I, Pinto FG, Al-Sadi A, Mohammad R, Tran VD
-- Source: PubMed
-- PMID: 41174103
-- Link: https://pubmed.ncbi.nlm.nih.gov/41174103/
-- Key finding / methods / datasets / limitations: **Extract from original paper after reading.**
-
 **LCN2 drives ferroptosis-associated ischemia-reperfusion injury after renal transplantation: integrated machine learning and in vivo validation.**
 - Authors: Wu Z, Yu B, He Q, Huang C
 - Source: PubMed
@@ -132,13 +125,6 @@ This document compiles 40 recent papers related to the topic. AI drafting was un
 - Link: https://doi.org/10.3390/bioengineering12030312
 - Key finding / methods / datasets / limitations: **Extract from original paper after reading.**
 
-**From machine learning to multimodal models: The AI revolution in enzyme engineering**
-- Authors: Ziyan Shi, Shicheng Xu, Sihan Xue, Kaiming Chen, Yifan Lu, Feiyue Wang, Siyu Long, Yannan Tian
-- Source: OpenAlex
-- DOI: 10.1016/j.bidere.2025.100044
-- Link: https://doi.org/10.1016/j.bidere.2025.100044
-- Key finding / methods / datasets / limitations: **Extract from original paper after reading.**
-
 ### 2024
 
 **AI-Driven Deep Learning Techniques in Protein Structure Prediction.**
@@ -169,6 +155,13 @@ This document compiles 40 recent papers related to the topic. AI drafting was un
 - Link: https://pubmed.ncbi.nlm.nih.gov/37828669/
 - Key finding / methods / datasets / limitations: **Extract from original paper after reading.**
 
+**Multi-Omics Integration With Machine Learning Identified Early Diabetic Retinopathy, Diabetic Macula Edema and Anti-VEGF Treatment Response.**
+- Authors: Pang Y, Luo C, Zhang Q, Zhang X, Liao N, Ji Y, Mi L, Gan Y
+- Source: PubMed
+- PMID: 39671223
+- Link: https://pubmed.ncbi.nlm.nih.gov/39671223/
+- Key finding / methods / datasets / limitations: **Extract from original paper after reading.**
+
 **Deep learning methods for protein function prediction**
 - Authors: Frimpong Boadu, Ahhyun Lee, Jianlin Jack Cheng
 - Source: OpenAlex
@@ -183,13 +176,6 @@ This document compiles 40 recent papers related to the topic. AI drafting was un
 - Link: https://doi.org/10.3390/ijms25158426
 - Key finding / methods / datasets / limitations: **Extract from original paper after reading.**
 
-**Machine Learning-Assisted Protein Structure Prediction: An AI Approach for Biochemical Insights**
-- Authors: Radha Mahendran, Akriti Dogra, Dinesh Mendhe, S. B G Tilak Babu, Shriniket Dixit, Surya Pratap Singh
-- Source: OpenAlex
-- DOI: 10.1109/iconstem60960.2024.10568895
-- Link: https://doi.org/10.1109/iconstem60960.2024.10568895
-- Key finding / methods / datasets / limitations: **Extract from original paper after reading.**
-
 **Protein function prediction as approximate semantic entailment**
 - Authors: Maxat Kulmanov, Francisco J. Guzmán‐Vega, Paula D Duek, Lydie Lane, Stefan T. Arold, Robert Hoehndorf
 - Source: OpenAlex
@@ -197,11 +183,25 @@ This document compiles 40 recent papers related to the topic. AI drafting was un
 - Link: https://doi.org/10.1038/s42256-024-00795-w
 - Key finding / methods / datasets / limitations: **Extract from original paper after reading.**
 
+**Machine Learning-Assisted Protein Structure Prediction: An AI Approach for Biochemical Insights**
+- Authors: Radha Mahendran, Akriti Dogra, Dinesh Mendhe, S. B G Tilak Babu, Shriniket Dixit, Surya Pratap Singh
+- Source: OpenAlex
+- DOI: 10.1109/iconstem60960.2024.10568895
+- Link: https://doi.org/10.1109/iconstem60960.2024.10568895
+- Key finding / methods / datasets / limitations: **Extract from original paper after reading.**
+
 **Improving protein function prediction by learning and integrating representations of protein sequences and function labels**
 - Authors: Frimpong Boadu, Jianlin Jack Cheng
 - Source: OpenAlex
 - DOI: 10.1093/bioadv/vbae120
 - Link: https://doi.org/10.1093/bioadv/vbae120
+- Key finding / methods / datasets / limitations: **Extract from original paper after reading.**
+
+**Leveraging machine learning models for peptide–protein interaction prediction**
+- Authors: Yin Song, Xuenan Mi, Diwakar Shukla
+- Source: OpenAlex
+- DOI: 10.1039/d3cb00208j
+- Link: https://doi.org/10.1039/d3cb00208j
 - Key finding / methods / datasets / limitations: **Extract from original paper after reading.**
 
 ### 2023
@@ -271,18 +271,18 @@ This document compiles 40 recent papers related to the topic. AI drafting was un
 - Link: https://doi.org/10.21015/vtcs.v10i2.1347
 - Key finding / methods / datasets / limitations: **Extract from original paper after reading.**
 
-**Protein–Ligand Docking in the Machine-Learning Era**
-- Authors: Chao Yang, Eric A. Chen, Yingkai Zhang
-- Source: OpenAlex
-- DOI: 10.3390/molecules27144568
-- Link: https://doi.org/10.3390/molecules27144568
-- Key finding / methods / datasets / limitations: **Extract from original paper after reading.**
-
 **Hom-Complex-Based Machine Learning (HCML) for the Prediction of Protein–Protein Binding Affinity Changes upon Mutation**
 - Authors: Xiang Liu, Huitao Feng, Jie Wu, Kelin Xia
 - Source: OpenAlex
 - DOI: 10.1021/acs.jcim.2c00580
 - Link: https://doi.org/10.1021/acs.jcim.2c00580
+- Key finding / methods / datasets / limitations: **Extract from original paper after reading.**
+
+**Protein–Ligand Docking in the Machine-Learning Era**
+- Authors: Chao Yang, Eric A. Chen, Yingkai Zhang
+- Source: OpenAlex
+- DOI: 10.3390/molecules27144568
+- Link: https://doi.org/10.3390/molecules27144568
 - Key finding / methods / datasets / limitations: **Extract from original paper after reading.**
 
 ### 2021
