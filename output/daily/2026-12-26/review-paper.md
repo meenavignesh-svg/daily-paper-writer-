@@ -192,18 +192,18 @@ This document compiles 40 recent papers related to the topic. AI drafting was un
 - Link: https://doi.org/10.3390/ijms25158426
 - Key finding / methods / datasets / limitations: **Extract from original paper after reading.**
 
-**Machine Learning-Assisted Protein Structure Prediction: An AI Approach for Biochemical Insights**
-- Authors: Radha Mahendran, Akriti Dogra, Dinesh Mendhe, S. B G Tilak Babu, Shriniket Dixit, Surya Pratap Singh
-- Source: OpenAlex
-- DOI: 10.1109/iconstem60960.2024.10568895
-- Link: https://doi.org/10.1109/iconstem60960.2024.10568895
-- Key finding / methods / datasets / limitations: **Extract from original paper after reading.**
-
 **Protein function prediction as approximate semantic entailment**
 - Authors: Maxat Kulmanov, Francisco J. Guzmán‐Vega, Paula D Duek, Lydie Lane, Stefan T. Arold, Robert Hoehndorf
 - Source: OpenAlex
 - DOI: 10.1038/s42256-024-00795-w
 - Link: https://doi.org/10.1038/s42256-024-00795-w
+- Key finding / methods / datasets / limitations: **Extract from original paper after reading.**
+
+**Machine Learning-Assisted Protein Structure Prediction: An AI Approach for Biochemical Insights**
+- Authors: Radha Mahendran, Akriti Dogra, Dinesh Mendhe, S. B G Tilak Babu, Shriniket Dixit, Surya Pratap Singh
+- Source: OpenAlex
+- DOI: 10.1109/iconstem60960.2024.10568895
+- Link: https://doi.org/10.1109/iconstem60960.2024.10568895
 - Key finding / methods / datasets / limitations: **Extract from original paper after reading.**
 
 **Improving protein function prediction by learning and integrating representations of protein sequences and function labels**
@@ -287,11 +287,11 @@ This document compiles 40 recent papers related to the topic. AI drafting was un
 - Link: https://doi.org/10.1021/acs.jcim.2c00580
 - Key finding / methods / datasets / limitations: **Extract from original paper after reading.**
 
-**Protein–Ligand Docking in the Machine-Learning Era**
-- Authors: Chao Yang, Eric A. Chen, Yingkai Zhang
+**DeepGOZero: improving protein function prediction from sequence and zero-shot learning based on ontology axioms**
+- Authors: Maxat Kulmanov, Robert Hoehndorf
 - Source: OpenAlex
-- DOI: 10.3390/molecules27144568
-- Link: https://doi.org/10.3390/molecules27144568
+- DOI: 10.1093/bioinformatics/btac256
+- Link: https://doi.org/10.1093/bioinformatics/btac256
 - Key finding / methods / datasets / limitations: **Extract from original paper after reading.**
 
 ### 2021

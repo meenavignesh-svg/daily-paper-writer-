@@ -300,14 +300,14 @@
     "pdf_url": "https://www.ijisrt.com/assets/upload/files/IJISRT26APR247.pdf"
   },
   {
-    "title": "Machine Learning-Assisted Protein Structure Prediction: An AI Approach for Biochemical Insights",
-    "year": "2024",
-    "authors": "Radha Mahendran, Akriti Dogra, Dinesh Mendhe, S. B G Tilak Babu, Shriniket Dixit, Surya Pratap Singh",
-    "doi": "10.1109/iconstem60960.2024.10568895",
+    "title": "AI-Driven Functional Protein Design: Machine Learning Approaches for Screening and Optimization",
+    "year": "2025",
+    "authors": "Yunze Jiang",
+    "doi": "10.1145/3778450.3778490",
     "pmid": "",
     "source": "OpenAlex",
-    "url": "https://doi.org/10.1109/iconstem60960.2024.10568895",
-    "pdf_url": null
+    "url": "https://doi.org/10.1145/3778450.3778490",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3778450.3778490"
   },
   {
     "title": "Protein function prediction as approximate semantic entailment",
@@ -320,14 +320,14 @@
     "pdf_url": "https://www.nature.com/articles/s42256-024-00795-w.pdf"
   },
   {
-    "title": "AI-Driven Functional Protein Design: Machine Learning Approaches for Screening and Optimization",
-    "year": "2025",
-    "authors": "Yunze Jiang",
-    "doi": "10.1145/3778450.3778490",
+    "title": "Machine Learning-Assisted Protein Structure Prediction: An AI Approach for Biochemical Insights",
+    "year": "2024",
+    "authors": "Radha Mahendran, Akriti Dogra, Dinesh Mendhe, S. B G Tilak Babu, Shriniket Dixit, Surya Pratap Singh",
+    "doi": "10.1109/iconstem60960.2024.10568895",
     "pmid": "",
     "source": "OpenAlex",
-    "url": "https://doi.org/10.1145/3778450.3778490",
-    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3778450.3778490"
+    "url": "https://doi.org/10.1109/iconstem60960.2024.10568895",
+    "pdf_url": null
   },
   {
     "title": "Leveraging Artificial Intelligence and Machine Learning for Characterizing Protein Corona, Nanobiological Interactions, and Advancing Drug Discovery",
@@ -360,16 +360,6 @@
     "pdf_url": "https://www.nature.com/articles/s41467-021-23303-9.pdf"
   },
   {
-    "title": "Hom-Complex-Based Machine Learning (HCML) for the Prediction of Protein–Protein Binding Affinity Changes upon Mutation",
-    "year": "2022",
-    "authors": "Xiang Liu, Huitao Feng, Jie Wu, Kelin Xia",
-    "doi": "10.1021/acs.jcim.2c00580",
-    "pmid": "",
-    "source": "OpenAlex",
-    "url": "https://doi.org/10.1021/acs.jcim.2c00580",
-    "pdf_url": null
-  },
-  {
     "title": "Improving protein function prediction by learning and integrating representations of protein sequences and function labels",
     "year": "2024",
     "authors": "Frimpong Boadu, Jianlin Jack Cheng",
@@ -380,6 +370,26 @@
     "pdf_url": null
   },
   {
+    "title": "Hom-Complex-Based Machine Learning (HCML) for the Prediction of Protein–Protein Binding Affinity Changes upon Mutation",
+    "year": "2022",
+    "authors": "Xiang Liu, Huitao Feng, Jie Wu, Kelin Xia",
+    "doi": "10.1021/acs.jcim.2c00580",
+    "pmid": "",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1021/acs.jcim.2c00580",
+    "pdf_url": null
+  },
+  {
+    "title": "DeepGOZero: improving protein function prediction from sequence and zero-shot learning based on ontology axioms",
+    "year": "2022",
+    "authors": "Maxat Kulmanov, Robert Hoehndorf",
+    "doi": "10.1093/bioinformatics/btac256",
+    "pmid": "",
+    "source": "OpenAlex",
+    "url": "https://doi.org/10.1093/bioinformatics/btac256",
+    "pdf_url": "https://academic.oup.com/bioinformatics/article-pdf/38/Supplement_1/i238/49887022/btac256.pdf"
+  },
+  {
     "title": "From machine learning to multimodal models: The AI revolution in enzyme engineering",
     "year": "2025",
     "authors": "Ziyan Shi, Shicheng Xu, Sihan Xue, Kaiming Chen, Yifan Lu, Feiyue Wang, Siyu Long, Yannan Tian",
@@ -388,15 +398,5 @@
     "source": "OpenAlex",
     "url": "https://doi.org/10.1016/j.bidere.2025.100044",
     "pdf_url": null
-  },
-  {
-    "title": "Protein–Ligand Docking in the Machine-Learning Era",
-    "year": "2022",
-    "authors": "Chao Yang, Eric A. Chen, Yingkai Zhang",
-    "doi": "10.3390/molecules27144568",
-    "pmid": "",
-    "source": "OpenAlex",
-    "url": "https://doi.org/10.3390/molecules27144568",
-    "pdf_url": "https://www.mdpi.com/1420-3049/27/14/4568/pdf?version=1658139749"
   }
 ]
